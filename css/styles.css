@@ -1,0 +1,361 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: black;
+    color:#ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+}
+
+main, .conteudo-principal {
+    flex: 1;
+}
+
+
+h1, h2 {
+    color: rgb(150, 5, 138);
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+a {
+    color: rgb(150, 5, 138);
+}
+
+
+ul, ol, li {
+    color: white
+}
+
+a:visited {
+    color: rgb(243, 111, 173);
+   
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 80px;
+
+    background-color: #181616;
+    border-bottom: 2px solid rgb(150, 5, 138);
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    font-family: "Press Start 2P", system-ui;
+}
+
+.logo span {
+    color:  rgb(175, 5, 161);
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #888;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: rgb(150, 5, 138);
+    
+}
+
+label {
+    color: rgb(150, 5, 138);
+}
+
+a:hover{
+     font-size: xx-large;
+}
+
+/* Estilo do link específico da Página de Contato */
+.pagina-contato a {
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.pagina-contato h1 {
+    color: rgb(150, 5, 138);
+    font-family: "Press Start 2P", system-ui;
+    font-size: x-large;
+    
+}
+
+.pagina-contato nav a {
+    text-decoration: none;
+    color: #888;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pagina-home a:hover {
+    font-size: xx-large;
+    
+}
+
+.pagina-index ul, ol, li, div, header, footer  {
+
+    color: rgb(255, 255, 255);
+}
+
+
+.pagina-index a:visited {
+    color: rgb(243, 111, 173);
+}
+.pagina-index a:hover {
+    font-size: xx-large;
+    
+}
+.pagina-index nav a {
+    text-decoration: none;
+    color: #888;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pagina-index nav a:hover {
+    color: rgb(150, 5, 138);
+    
+}
+
+/* pagina curriculo */
+
+.pagina-curriculo strong {
+    color:#ffffff
+}
+
+
+/*rodape */
+
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid rgb(150, 5, 138); /*  cria a borda no topo */
+    background-color: #0a0a0a; /* fundo do rodape */
+    color: #ffffff !important; /* important p o bglh entender q eh importante por a color em branco */
+    font-size: 0.85rem;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 50px; /* espaço acima da linha */
+}
+
+footer b {
+    color: rgb(196, 14, 180) !important; 
+    font-weight: normal; 
+}
+
+.btn-index { 
+    display: inline-block;
+    background-color:#292525; 
+    color: white; 
+    padding: 0.7rem 1.6rem; 
+    border-radius: 6px; 
+    font-weight: 700; 
+    font-size: 0.95rem; 
+    text-decoration: none; 
+    transition: 0.3s; }
+
+.btn-index:hover { 
+    background-color:   rgb(99, 4, 91); 
+    color: white; 
+    text-decoration: none; 
+    transition: 0.3s}
+    
+/* parte do feed index */ 
+
+.post-gallery img {
+    width: 100%;       /* Faz a imagem ocupar toda a largura da 'caixinha' da grade */
+    height: 200px;     /* Define uma altura fixa para todas ficarem simétricas */
+    object-fit: cover; /* Corta a imagem proporcionalmente para não ficar esticada ou espremida */
+    border-radius: 4px;/* Opcional: um leve arredondado nos cantos igual ao seu print */
+}
+
+.post-gallery {
+    display: grid; /* Diz ao navegador para tratar esse elemento como uma grade */
+    
+    /* Define a quantidade e o tamanho das colunas */
+    grid-template-columns: repeat(3, 1fr); 
+    
+    gap: 10px; /* Define o espaçamento (borda preta/vazia) entre as fotos */
+    
+    max-width: 600px; /* Opcional: limita o tamanho máximo da galeria na tela */
+}
+
+/* 1. Centralizar e dar cara de "Post de Instagram/Blog" para o card */
+.post-card {
+    background-color: #121212; /* Ajuste para a cor de fundo do seu modo escuro */
+    border: 2px solid #4a0e4e;  /* Uma borda roxa escura bem fina ao redor do post inteiro */
+    border-radius: 8px;        /* Cantos arredondados no card */
+    padding: 20px;             /* Espaçamento interno para o conteúdo não colar na borda */
+    max-width: 700px;          /* Limita a largura máxima do post */
+    margin: 40px auto;         /* O "auto" nas laterais centraliza o card inteirinho na tela! */
+}
+
+/* 2. Ajustar o cabeçalho do post para não ficar espalhado */
+.post-header {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333; /* Linha sutil separando o título das fotos */
+    padding-bottom: 10px;
+}
+
+/* 3. A Galeria em Grid (centralizada dentro do card) */
+.post-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px; /* Aumentei um pouquinho o espaço entre os blocos */
+    margin: 0 auto;
+}
+
+/* 4. Estilizar a caixinha da foto + legenda */
+.gallery-item {
+    margin: 0; /* Remove as margens padrão que o navegador coloca no <figure> */
+    background-color: #1a1a1a; /* Fundo levemente mais claro que o card */
+    border: 1px solid #333;    /* Borda sutil ao redor de cada foto individual */
+    border-radius: 6px;
+    padding: 8px;              /* Espaço entre a foto/texto e a bordinha deles */
+    text-align: center;        /* Centraliza o texto da legenda */
+}
+
+/* 5. Garantir que a imagem ocupe o espaço correto dentro do figure */
+.gallery-item img {
+    width: 100%;
+    height: 150px;             /* Ajustei a altura para compensar o espaço do texto */
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* 6. Estilizar o mini texto/data embaixo da foto */
+.gallery-item figcaption {
+    font-size: 0.8rem;         /* Texto menorzinho */
+    color: #b3b3b3;            /* Cor cinza claro para dar menos destaque que o título */
+    margin-top: 6px;           /* Distância entre a imagem e o texto */
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.gallery-item b {
+    color:rgb(150, 5, 138);
+}
+
+.form-group {
+margin-bottom: 15px;
+}
+
+.pagina-contato input, textarea {
+    width: 100%;
+    padding:1%;
+    background-color: #181616;
+    color: white;
+} 
+
+/* TEMA CLAROOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO */
+
+body.tema-claro {
+    background-color: #ffffff !important;
+    color: #121212 !important;
+}
+
+
+body.tema-claro h1, 
+body.tema-claro h2, 
+body.tema-claro p, 
+body.tema-claro li, 
+body.tema-claro div {
+    color: #121212 !important;
+}
+
+/* clareia o fundo cinza dos posts da index */
+body.tema-claro .post-card {
+    background-color: #f0f0f0;
+    border-color: #ccc;
+}
+
+/* clareia os itens individuais do feed */
+body.tema-claro .gallery-item {
+    background-color: #e0e0e0;
+    border-color: #bbb;
+}
+
+
+
+body.tema-claro footer p {
+    color: rgb(255, 255, 255)!important;
+}
+
+body.tema-claro .logo {
+    color: #ffffff !important;
+}
+
+.pagina-contato nav a:hover {
+    color: rgb(150, 5, 138);
+    
+}
+
+.pagina-contato a:visited {
+    color: rgb(243, 111, 173);
+}
+
+body.tema-claro input, 
+body.tema-claro textarea {
+    background-color: #d4d3d3 !important; /* Muda o fundo para um cinza bem clarinho */
+    color: #121212 !important;            /* Muda a cor da letra digitada para preto */
+    border: 1px solid #ccc !important;     /* Adiciona uma bordinha cinza para dar contorno */
+}
+
+body.tema-claro .post-header, body.tema-claro .post-footer {
+    color: black !important;
+    background-color: #f0f0f0 !important;
+}
+
+body.tema-claro .post-footer p {
+    color: black !important;
+}
+
+ul li button, .btn-enviar { 
+    display: inline-block;
+    background-color:#292525; 
+    color: white; 
+    padding: 0.7rem 1.6rem; 
+    border-radius: 15px; 
+    font-weight: 700; 
+    font-size: 0.95rem; 
+    text-decoration: none; 
+    transition: 0.3s;
+ }
+
+ul li button:hover, .btn-enviar:hover { 
+    background-color: rgb(99, 4, 91); 
+    color: white; 
+    text-decoration: none; 
+    transition: 0.3s;
+    font-size: xx-large
+}
+
+ul li h2, ul li h1 {
+    color: white;
+}
+
+body.pagina-receitas h2 {
+    color: white;
+    margin: 10px;
+}
