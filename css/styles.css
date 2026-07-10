@@ -1,4 +1,3 @@
-
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -358,4 +357,120 @@ ul li h2, ul li h1 {
 body.pagina-receitas h2 {
     color: white;
     margin: 10px;
+}
+
+/* ===================== RESPONSIVO / MOBILE ===================== */
+
+/* Imagens nunca estouram a tela, mesmo com width fixo no HTML */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tabelas ganham rolagem horizontal em vez de quebrar o layout */
+table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    max-width: 100%;
+}
+
+/* Botões do menu (tema, A+, A-) com aparência e área de toque melhores */
+nav button {
+    background: transparent;
+    border: 1px solid rgb(150, 5, 138);
+    color: #ccc;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
+
+nav button:hover {
+    background-color: rgb(150, 5, 138);
+    color: white;
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+        justify-content: flex-start;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .post-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        text-align: center;
+        gap: 10px 14px;
+    }
+
+    nav a, nav button {
+        font-size: 0.8rem;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .intro-conteudo h1,
+    main h1,
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .post-card {
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    .post-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .gallery-item img {
+        height: 110px;
+    }
+
+    main, .contato-container {
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .pagina-contato input,
+    .pagina-contato textarea {
+        font-size: 16px; /* evita o iOS dar zoom automático ao focar no campo */
+    }
+
+    /* evita que o hover de aumentar a fonte "explode" o layout no toque */
+    a:hover {
+        font-size: inherit;
+    }
+}
+
+@media (max-width: 400px) {
+    .post-gallery {
+        grid-template-columns: 1fr;
+    }
 }
